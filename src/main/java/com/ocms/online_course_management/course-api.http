@@ -1,0 +1,27 @@
+
+### Add a course
+
+POST http://localhost:8081/api/courses
+Content-Type: application/json
+
+{
+  "title": "Java Programming",
+  "description": "Learn Java from basics",
+  "category": "Programming",
+  "instructor": "Rahul"
+}
+
+
+
+
+
+### Get all courses
+GET http://localhost:8081/api/courses
+
+### Get course by ID
+GET http://localhost:8081/api/courses/1
+
+### Delete course by ID
+DELETE http://localhost:8081/api/courses/1
+
+
